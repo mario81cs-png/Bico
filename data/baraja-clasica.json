@@ -1,0 +1,18 @@
+[
+  {"id":"coruna-mesa","title":"Salir a comer por Coruña","category":"Comer fuera","text":"Un rato sin prisas y algo rico para compartir. Consultad la ficha y los horarios antes de salir.","choices":[
+    {"name":"Peculiar","mapQuery":"Peculiar Rúa Galera 24 A Coruña"},{"name":"A Taberna de Cunqueiro","mapQuery":"A Taberna de Cunqueiro Rúa Estrella 22 A Coruña"},{"name":"Terreo Cocina Casual","mapQuery":"Terreo Cocina Casual Rúa San Andrés 109 A Coruña"},{"name":"A Pulpeira de Melide","mapQuery":"A Pulpeira de Melide Praza de España 16 A Coruña"},{"name":"A Mundiña","mapQuery":"A Mundiña Rúa Real 77 A Coruña"}]},
+  {"id":"mundo-cena","title":"Un pasaporte para la cocina","category":"Cocina internacional en casa","text":"Escoged un país. Repartid la compra y quedaos con una receta que os apetezca.","choices":[
+    {"name":"México: tacos a vuestro gusto"},{"name":"Francia: galettes y manzana"},{"name":"Japón: onigiris de dos sabores"},{"name":"Italia: pasta fresca y postre"},{"name":"Perú: causa limeña casera"}]},
+  {"id":"galicia-pueblo","title":"Un pueblo nuevo","category":"Descubrir Galicia","text":"Elegid un pueblo, un paseo y un sitio para tomar un café. Comprobad el trayecto desde A Coruña antes de decidir.","choices":[
+    {"name":"Betanzos","mapQuery":"Betanzos Galicia"},{"name":"Pontedeume","mapQuery":"Pontedeume Galicia"},{"name":"Santa Cruz de Oleiros","mapQuery":"Santa Cruz Oleiros"},{"name":"Sada","mapQuery":"Sada Galicia"},{"name":"Caión","mapQuery":"Caión A Laracha"}]},
+  {"id":"cultura-cerca","title":"Una tarde de cultura","category":"Cine y cultura","text":"Elegid el tipo de plan; consultad primero el horario y las entradas, si hacen falta.","choices":[
+    {"name":"Museo de Belas Artes da Coruña","mapQuery":"Museo de Belas Artes da Coruña"},{"name":"Una película en cine"},{"name":"Una visita guiada por A Coruña"},{"name":"Una exposición temporal"},{"name":"Una obra de teatro"}]},
+  {"id":"casa-sorpresa","title":"La mejor butaca está en casa","category":"Planes en casa","text":"Cero prisas. Cada cual aporta algo para que el plan tenga una sorpresa.","choices":[
+    {"name":"Cine en casa y aperitivos sorpresa"},{"name":"Un álbum con fotos del año"},{"name":"Brunch de domingo hecho entre los dos"},{"name":"Una noche de juegos de mesa"},{"name":"Cena con un menú inventado entre los dos"}]},
+  {"id":"naturaleza-toto","title":"Un paseo para tres","category":"Naturaleza y planes con Totó","text":"Comprobad normas para perros, normativa de playas y el pronóstico antes de salir. Si no conocéis el inicio exacto, añadid una guía, no un punto aproximado.","choices":[
+    {"name":"Un paseo por la costa con Totó"},{"name":"Pícnic corto con Totó"},{"name":"Vuelta por un parque cercano"},{"name":"Buscar una ruta fácil entre árboles"},{"name":"Una vuelta urbana larga con Totó"}]},
+  {"id":"escapada-noche","title":"Una noche fuera","category":"Escapadas","text":"Elegid zona y presupuesto, luego mirad horarios y alojamiento. La carta no hace ninguna reserva.","choices":[
+    {"name":"Una noche por las Rías Altas"},{"name":"Una noche en Santiago de Compostela"},{"name":"Una noche junto a la Costa da Morte"},{"name":"Una noche en la ría de Ares"},{"name":"Una noche cerca de Ferrol"}]},
+  {"id":"especial","title":"Algo que no hacemos todos los días","category":"Experiencias especiales","text":"Antes de decidir, confirmad si está disponible y cuánto cuesta.","choices":[
+    {"name":"Una mañana de balneario"},{"name":"Un paseo en barco"},{"name":"Un concierto pequeño"},{"name":"Un desayuno en un hotel con encanto"},{"name":"Visitar un obrador artesanal"}]}
+]

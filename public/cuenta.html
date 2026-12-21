@@ -1,0 +1,32 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#f8f2e9"><title>Opciones · Bico</title><link rel="stylesheet" href="citas-171.css">
+<link rel="icon" href="/bico-icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/bico-icon.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/bico-icon-180.png" sizes="180x180">
+<link rel="manifest" href="/bico.webmanifest">
+<link rel="stylesheet" href="/bico-ui-1.css"><link rel="stylesheet" href="/cuentas-2.css"><script defer src="/cuentas-3.js"></script></head>
+<body data-page="cuenta"><header class="site-head"><div class="wrap top"><a href="/" class="brand"><span class="brand-icon" aria-hidden="true">♥</span><span>Citas sorpresa<small>CON BICO</small></span></a><nav aria-label="Otras vistas"><a href="/">← Volver a la baraja</a></nav></div></header>
+<main class="wrap account-wrap">
+<section class="hero"><div class="intro"><p class="eyebrow">A TÚA CONTA</p><h1>Opciones<span class="dot">.</span></h1><p id="who">Cargando…</p></div></section>
+<section class="panel plan" id="share"><p class="eyebrow">COMPARTIR</p><h2>Con quién compartes Bico</h2><div id="share-body"></div></section>
+<section class="panel plan" id="cycle"><p class="eyebrow">A CARTA</p><h2>Cuándo llega la carta</h2>
+<p class="muted" id="cycle-text">Es un ajuste compartido: si lo cambias, cambia también para la otra persona.</p>
+<form id="cycle-form" class="proposal"><label>Día en que se abre la carta<select name="day"><option value="1">Lunes</option><option value="2">Martes</option><option value="3">Miércoles</option><option value="4">Jueves</option><option value="5">Viernes</option><option value="6">Sábado</option><option value="0">Domingo</option></select></label>
+<fieldset class="cycle-mode"><legend>Hasta cuándo dura</legend>
+<label class="check"><input type="radio" name="mode" value="siete"> 7 días naturales: si se abre el martes, dura hasta el lunes siguiente</label>
+<label class="check"><input type="radio" name="mode" value="domingo"> Hasta el domingo de esa semana</label></fieldset>
+<button class="btn">Guardar</button><p class="hint" id="cycle-status" hidden></p><p class="err" id="cycle-error" hidden></p></form></section>
+<section class="panel plan" id="past" hidden><p class="eyebrow">PERSONAS DE ANTES</p><h2>Quién aparece en tus recuerdos</h2>
+<p class="muted">Tus planes hechos siguen en tu diario. Por defecto no sale el nombre de nadie con quien ya no compartes Bico, tampoco en lo que exportes. Aquí puedes volver a mostrar a cada persona si quieres.</p><div id="past-list"></div></section>
+<section class="panel plan" id="account"><p class="eyebrow">TU CUENTA</p><h2>Tus datos</h2>
+<form id="email-form" class="proposal"><label>Correo<input name="email" type="email" autocomplete="email" required></label><button class="btn ghost">Guardar correo</button></form>
+<form id="password-form" class="proposal"><label>Contraseña actual<input name="actual" type="password" autocomplete="current-password" required></label><label>Contraseña nueva<input name="nueva" type="password" autocomplete="new-password" minlength="8" required></label><button class="btn ghost">Cambiar contraseña</button></form>
+<p class="ok" id="account-ok" hidden></p><p class="err" id="account-error" hidden></p></section>
+<details class="journal-week entry-group" id="advanced"><summary><span class="group-title">Opciones avanzadas</span></summary>
+<div class="advanced-body">
+<div id="unlink-box" hidden><h3>Desvincularte</h3><p class="muted" id="unlink-text"></p>
+<form id="unlink-form" class="proposal"><label>Escribe DESVINCULAR para confirmar<input name="confirm" autocomplete="off" required></label><button class="btn danger">Desvincularme</button></form></div>
+<h3>Borrar mi cuenta</h3><p class="muted">Se borran tu cuenta y tus recuerdos. Si compartes Bico, la otra persona conserva los planes hechos, pero no tus notas.</p>
+<form id="delete-form" class="proposal"><label>Tu contraseña<input name="contraseña" type="password" autocomplete="current-password" required></label><button class="btn danger">Borrar mi cuenta para siempre</button></form>
+<p class="err" id="advanced-error" hidden></p></div></details>
+<p class="account-links"><a href="/privacidad">Política de privacidad</a></p>
+</main></body></html>

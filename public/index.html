@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2e9"><meta name="robots" content="noindex">
+  <title>Citas sorpresa · Bico</title>
+  <link rel="stylesheet" href="citas-171.css">
+  <script defer src="citas-192.js"></script>
+  <script defer src="avisos-172.js"></script>
+  <link rel="stylesheet" href="/vuelos-auto.css"><script defer src="/vuelos-auto.js"></script>
+
+<link rel="icon" href="/bico-icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/bico-icon.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/bico-icon-180.png" sizes="180x180">
+<link rel="manifest" href="/bico.webmanifest">
+<script defer src="/instalar-bico.js"></script>
+<link rel="stylesheet" href="/bico-ui-1.css"><link rel="stylesheet" href="/cuentas-2.css"></head>
+<body>
+<header class="site-head">
+  <div class="wrap top">
+    <a href="index.html" class="brand"><span class="brand-icon" aria-hidden="true">♥</span><span>Citas sorpresa<small>CON BICO</small></span></a>
+    <nav aria-label="Otras vistas"><a href="diario.html">Diario</a><a href="viajes.html">Viajes <span aria-hidden="true">↗</span></a><a href="#historial">Historial</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="intro">
+      <p class="eyebrow"><span class="bead"></span> VUESTRA BARALLA DE LOS JUEVES</p>
+      <h1 id="page-title">Holi! Son Bico<span class="dot">.</span></h1>
+      <p>Achuchable, un pouco larpeiro. Eu gardo a sorpresa; vós escolledes o plan.</p>
+      <a href="#plan" class="jump">Ir a vuestra carta <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="mascot"><img src="bico.svg" alt="Bico, el mapache de la baraja, con una carta sorpresa."></div>
+  </section>
+  <section class="sim" aria-labelledby="demo-label">
+    <div><span class="tag" id="demo-label">BARALLA PRIVADA</span><p id="profile">Conectando…</p></div><span class="account-actions"><a href="/cuenta" class="ghost btn-link">Opciones</a><button type="button" id="logout" class="ghost">Salir</button></span>
+  </section>
+  <section class="panel auto-fares" id="auto-fares" aria-labelledby="auto-fares-title" hidden>
+    <h2 id="auto-fares-title">✈ Chollos de vuelo</h2>
+    <div id="auto-fare-list"></div>
+    <small>Ida y vuelta para dos, sin extras. Los precios pueden cambiar.</small>
+  </section>
+  <p class="muted" id="auto-fare-status" role="status" hidden></p>
+  <div class="workspace">
+    <section id="plan" class="panel plan" aria-labelledby="plan-title">
+      <div class="section-top">
+        <div><p class="eyebrow">BARALLA COMPARTIDA · CADA SEMANA</p><h2 id="plan-title">La carta de esta semana</h2></div>
+        <span class="date-chip" id="week-date">Esta semana</span>
+      </div>
+      <section id="agenda" class="weekly-agenda" aria-labelledby="agenda-title">
+        <div class="weekly-agenda-head">
+          <span class="side-icon" aria-hidden="true">✿</span>
+          <div><h3 id="agenda-title">Feiras e festas</h3><p class="muted" id="agenda-summary">Agenda opcional del finde</p></div>
+        </div>
+        <ul class="agenda-preview" id="agenda-preview" aria-label="Algunas ideas del fin de semana" hidden></ul>
+        <details id="agenda-more">
+          <summary id="agenda-toggle">Ver agenda y marcar favoritos</summary>
+          <div class="agenda-items">
+            <p class="muted">Marcáis lo que os apetezca. Si coincidís, Bico os lo muestra aquí, sin cambiar vuestra carta.</p>
+            <p id="agenda-state" class="muted" role="status"></p><div id="events"></div>
+            <p class="muted">Fuentes automáticas: <a href="https://abertos.xunta.gal/catalogo/cultura-ocio-deporte/-/dataset/0045/axenda-cultura-galicia" target="_blank" rel="noopener noreferrer">Cultura de Galicia (Xunta)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · <a href="https://www.coruna.gal/web/es/rss" target="_blank" rel="noopener noreferrer">Concello da Coruña</a> · <a href="https://www.turismoleiros.org/es/agenda/" target="_blank" rel="noopener noreferrer">Oleiros</a> · <a href="https://www.sada.gal/agenda" target="_blank" rel="noopener noreferrer">Sada</a>. También consulta <a href="https://www.santiagoturismo.com/axenda-cultural">Turismo de Santiago</a>, <a href="https://www.ferrolcultura.gal/">Ferrol Cultura</a>, <a href="https://visitacostadamorte.com/agenda">Costa da Morte</a> y <a href="https://carral.es/">Carral</a>. Se suman <a href="https://novas.betanzos.es/eventos/">Concello de Betanzos</a>, <a href="https://betanzoshoxe.es/es/agenda/">BetanzosHoxe</a>, <a href="https://www.pontedeume.gal/eventos/">Concello de Pontedeume</a> y <a href="https://tastegalicia.com/agenda/">Taste Galicia</a>. Cada plan enlaza con su fuente.</p>
+          </div>
+        </details>
+        <div id="event-match" role="status"></div>
+      </section>
+      <div id="play"><p class="muted">Abriendo vuestra baraja…</p></div>
+    </section>
+    <aside class="side" aria-label="Otros planes">
+      <a class="panel trip" href="viajes.html"><span class="side-icon" aria-hidden="true">✦</span><span><strong>Viajes</strong><small>Una baraja aparte</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+    </aside>
+  </div>
+  <section id="historial" class="panel archive" aria-labelledby="history-title">
+    <div class="section-top"><div><p class="eyebrow">AS VOSAS ESCOLLAS</p><h2 id="history-title">Planes acordados</h2></div><span class="date-chip" id="history-count">0 planes</span></div>
+    <div id="history"></div>
+    <a class="jump" href="diario.html">Abrir el diario de Bico y el mapa ↗</a>
+  </section>
+  <details class="panel archive notice-panel" id="push-panel">
+    <summary class="notice-summary"><img src="/bico-icon-32.png" width="32" height="32" alt=""><span><strong>Avisos de Bico</strong><small>Elige qué avisos recibir en este navegador</small></span></summary>
+    <div class="notice-body">
+      <div class="notice-grid">
+    <article class="notice-tile notice-thursday">
+      <div class="notice-tile-title"><span class="notice-icon" aria-hidden="true">✿</span><div><h3 id="notice-thursday-title">Carta nueva · 9:00</h3><p>Una invitación de Bico a abrir la carta, el día que la tengáis puesta.</p></div></div>
+      <div class="notice-toggle-row"><span class="notice-state" id="push-thursday-state">Sin comprobar</span><button id="push-thursday" class="notice-switch" type="button" aria-pressed="false" aria-labelledby="push-thursday notice-thursday-title" disabled>Activar aquí</button></div>
+    </article>
+    <article class="notice-tile notice-friday">
+      <div class="notice-tile-title"><span class="notice-icon" aria-hidden="true">◷</span><div><h3 id="notice-friday-title">Al día siguiente · 10:00, 18:00 y 21:00</h3><p>Solo si la otra persona ya votó y tú aún no.</p></div></div>
+      <div class="notice-toggle-row"><span class="notice-state" id="push-friday-state">Sin comprobar</span><button id="push-friday" class="notice-switch" type="button" aria-pressed="false" aria-labelledby="push-friday notice-friday-title" disabled>Activar aquí</button></div>
+    </article>
+    <article class="notice-tile notice-vote">
+      <div class="notice-tile-title"><span class="notice-icon" aria-hidden="true">♥</span><div><h3 id="notice-vote-title">Cuando vote la otra persona</h3><p>Te avisa una vez, sin revelar qué eligió.</p></div></div>
+      <div class="notice-toggle-row"><span class="notice-state" id="push-vote-state">Sin comprobar</span><button id="push-vote" class="notice-switch" type="button" aria-pressed="false" aria-labelledby="push-vote notice-vote-title" disabled>Activar aquí</button></div>
+    </article>
+    <article class="notice-tile notice-match">
+      <div class="notice-tile-title"><span class="notice-icon" aria-hidden="true">✦</span><div><h3 id="notice-match-title">Coincidencias en la agenda</h3><p>Un aviso si los dos marcáis el mismo evento.</p></div></div>
+      <div class="notice-toggle-row"><span class="notice-state" id="push-match-state">Sin comprobar</span><button id="push-match" class="notice-switch" type="button" aria-pressed="false" aria-labelledby="push-match notice-match-title" disabled>Activar aquí</button></div>
+    </article>
+      </div>
+      <div class="notice-tools">
+        <p class="muted">Cada aviso tiene un navegador elegido. Si lo activas en el móvil, deja de llegar al ordenador para ese perfil.</p>
+        <div class="row"><button id="push-on" class="btn" type="button" disabled>Activar avisos</button><button id="push-test" class="btn secondary" type="button" disabled>Enviar prueba</button><button id="push-off" class="notice-switch notice-muted" type="button" disabled>Desactivar todo aquí</button></div>
+        <p class="muted notice-feedback" id="push-status" role="status"></p>
+      </div>
+    </div>
+  </details>
+  <footer class="foot"><span>♥ Citas sorpresa · Baraja privada</span><span>Aviso de carta nueva opcional</span></footer>
+</main>
+<div class="visually-hidden" id="announce" role="status"></div>
+<noscript>Activa JavaScript para poder probar la baraja.</noscript>
+</body></html>

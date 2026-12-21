@@ -1,0 +1,71 @@
+'use strict';
+const assert=require('node:assert/strict'),test=require('node:test'),{once}=require('node:events');
+const {app}=require('../app.cjs'),{memory}=require('../lib/storage.cjs'),{suggested}=require('../lib/diario.cjs');
+async function server(t){
+ const store=memory();let now=new Date('2026-12-05T13:00:00Z');
+ const s=app({store,secure:false,credentials:{mario:'mario-diario-test-long',diana:'diana-diario-test-long'},now:()=>now,rand:()=>0});
+ s.listen(0,'127.0.0.1');await once(s,'listening');t.after(()=>new Promise(r=>s.close(r)));
+ const base='http://127.0.0.1:'+s.address().port;
+ const login=async who=>(await fetch(base+'/login',{method:'POST',redirect:'manual',body:new URLSearchParams({usuario:who,contraseña:who+'-diario-test-long'})})).headers.get('set-cookie').split(';')[0];
+ const req=async(cookie,path,data,extra={})=>{
+  const r=await fetch(base+path,{redirect:'manual',headers:{cookie,...(data?{'content-type':'application/json'}:{}),...extra},...(data?{method:'POST',body:JSON.stringify(data)}:{})});
+  return {status:r.status,data:r.headers.get('content-type')?.includes('application/json')?await r.json():await r.text()};
+ };
+ const [m,d]=await Promise.all([login('mario'),login('diana')]);
+ return {store,m,d,req,clock:iso=>{now=new Date(iso);},journal:who=>req(who,'/api/diario'),act:(who,type,payload)=>req(who,'/api/action',{type,payload,week:'2026-12-03'})};
+}
+test('private journal freezes agenda, separates activity from agreements and does not expose options chosen',async t=>{
+ const x=await server(t),{m,d}=x;
+ assert.equal((await x.req('','/api/diario')).status,401);
+ assert.equal((await x.req('','/diario.html')).status,303);
+ assert.equal((await x.req('','/diario-mapa.json')).status,303);
+ assert.match((await x.req(m,'/diario.html')).data,/O diario de Bico/);
+ const initial=(await x.req(m,'/api/state')).data;
+ const event=initial.events.find(e=>e.id==='betanzos-pincho');assert(event);
+ const event2=initial.events.find(e=>e.id!=='betanzos-pincho');
+ await x.act(m,'event',event.id);await x.act(d,'event',event.id);
+ await x.act(d,'event',event2.id);
+ await Promise.all([x.act(m,'draw'),x.act(d,'draw')]);
+ await x.act(d,'vote','item-0');
+ let v=(await x.journal(m)).data;
+ assert.equal(v.weeks[0].events.find(e=>e.id===event.id).shared,true);
+ assert.equal(v.weeks[0].events.find(e=>e.id===event2.id).shared,false);
+ assert.equal(v.weeks[0].firstVoter,null);
+ assert(!JSON.stringify(v).includes('item-0'));
+ assert.equal(v.periods[0].diana.votes,0);
+ await x.act(m,'vote','item-1');await x.act(m,'vote','item-0');
+ assert.equal((await x.journal(d)).data.weeks[0].outcome,'acordado');
+ x.clock('2026-12-07T08:00:00Z');
+ v=(await x.journal(m)).data;
+ assert.equal(v.weeks[0].firstVoter,'diana');assert.equal(v.weeks[0].firstMatch,false);
+ assert.equal(v.weeks[0].events.length,initial.events.length);
+ assert.equal(v.periods[0].diana.votes,1);
+ assert(!JSON.stringify(v).includes('item-0'));
+ const statuses=v.sources.filter(s=>s.ref.startsWith('e:'));
+ const source=statuses.find(s=>s.title===event.title);
+ assert.equal(source.suggested.place,'Betanzos');
+ assert.equal(v.entries.length,0);
+ const b={type:'save',ref:source.ref,title:source.title,status:'done',date:'2026-12-05',place:'Betanzos',lat:43.281,lng:-8.212,precision:'localidad',note:'Croquetas muy buenas',repeat:'yes'};
+ assert.equal((await x.req(m,'/api/diario',b,{'sec-fetch-site':'cross-site'})).status,415);
+ assert.equal((await x.req(m,'/api/diario',{...b,lat:'43.281'})).status,400);
+ assert.equal((await x.req(m,'/api/diario',{...b,date:'2027-12-05'})).status,400);
+ assert.equal((await x.req(m,'/api/diario',b)).status,200);
+ assert.equal((await x.req(d,'/api/diario',b)).status,409);
+ const dView=(await x.journal(d)).data,e=dView.entries[0];assert.equal(e.note,b.note);assert.equal(e.pin.precision,'localidad');
+ assert.equal((await x.req(d,'/api/diario',{type:'remove',id:e.id})).status,200);
+ assert.equal((await x.journal(m)).data.entries.length,0);assert.equal((await x.journal(m)).data.weeks[0].outcome,'acordado');
+});
+test('historical agreement still appears but prior votes/order and old agenda are not invented',async t=>{
+ const x=await server(t);
+ await x.store.modify(db=>{db.weeks['2026-11-26']={card:{category:'Pueblos',title:'Un pueblo'},choices:[{id:'uno',name:'Paseo'}],agreed:'uno',votes:{mario:'uno',diana:'uno'},agenda:{mario:[],diana:[]}};});
+ let j=(await x.journal(x.d)).data;assert.equal(j.weeks[0].agreement,'Paseo');assert.equal(j.weeks[0].firstMatch,null);assert.equal(j.weeks[0].opened,null);assert.deepEqual(j.weeks[0].events,[]);
+ const a={type:'save',title:'Cocinar juntos',date:'2026-12-06',status:'pending',note:'Sin ubicación',category:'En casa'};
+ assert.equal((await x.req(x.d,'/api/diario',a)).status,200);
+ j=(await x.journal(x.m)).data;assert.equal(j.entries[0].pin,null);assert.equal(j.entries[0].status,'pending');
+});
+test('location suggestions do not follow short links or invent venue-level coordinates',()=>{
+ assert.equal(suggested({maps:'https://maps.app.goo.gl/example'}),null);
+ assert.deepEqual(suggested({maps:'https://www.google.com/maps/search/?api=1&query=43.37,-8.4'}),{lat:43.37,lng:-8.4,precision:'exacta'});
+ assert.equal(suggested({maps:'https://www.google.com/maps/search/?api=1&query=Peculiar+A+Coru%C3%B1a'}).precision,'localidad');
+ assert.equal(suggested({place:'Santiago · Mercado'}).place,'Santiago de Compostela');
+});

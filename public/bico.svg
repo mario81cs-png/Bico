@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" role="img" aria-labelledby="bico-title bico-desc">
+<title id="bico-title">Bico, el mapache</title>
+<desc id="bico-desc">Un mapache redondito con bufanda verde salvia y una carta sorpresa con un corazón.</desc>
+<defs>
+ <linearGradient id="bico-coat" x2=".35" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#a9aba0"/><stop offset="1" stop-color="#818981"/></linearGradient>
+ <linearGradient id="bico-face" x2=".28" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff4df"/><stop offset="1" stop-color="#ebd9bf"/></linearGradient>
+ <clipPath id="bico-tail"><path d="M287 275c24-7 42-22 59-43 14-18 24-40 42-47 21-8 38 9 36 32-1 29-23 65-52 82-28 16-57 20-85 16z"/></clipPath>
+</defs>
+<ellipse cx="223" cy="326" rx="135" ry="12" fill="#524a42" opacity=".12"/>
+<g stroke="#3f4842" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M287 275c24-7 42-22 59-43 14-18 24-40 42-47 21-8 38 9 36 32-1 29-23 65-52 82-28 16-57 20-85 16z" fill="url(#bico-coat)"/>
+ <g clip-path="url(#bico-tail)" fill="#515b54" stroke="none"><path d="M325 241c8 18 23 33 52 44l-18 23c-29-10-52-31-59-52z"/><path d="M355 206c11 19 28 32 54 40l-8 21c-29-6-47-21-59-43z"/><path d="M390 175c4 16 16 26 38 32l5-27-30-15z"/></g>
+ <path d="M287 275c24-7 42-22 59-43 14-18 24-40 42-47 21-8 38 9 36 32-1 29-23 65-52 82-28 16-57 20-85 16z" fill="none"/>
+ <path d="M150 253c-4-23 17-49 45-55 38-8 75 6 91 32 11 18 13 42 9 63-3 19-22 26-49 27h-77c-25-1-37-11-35-31 1-13 5-25 16-36z" fill="url(#bico-coat)"/>
+ <path d="M176 250c11-14 50-17 71-2 13 9 20 26 16 42-6 16-30 20-51 19-29-1-49-7-50-20-2-15 3-28 14-39z" fill="url(#bico-face)" stroke="none"/>
+ <path d="M155 287c-21 0-38 11-37 22 1 12 13 17 37 17 25 0 35-7 34-17-1-11-14-22-34-22zm103 0c-21 0-38 11-37 22 1 12 13 17 37 17 25 0 35-7 34-17-1-11-14-22-34-22z" fill="#515b54"/>
+ <path d="M140 310l-1 6m12-7v7m96-6-1 6m12-7v7" stroke="#a3a69a" stroke-width="2"/>
+ <path d="M128 137c-27-14-41-42-42-68-1-11 6-15 16-13 28 5 55 18 66 42zm160-37c11-22 34-38 60-49 10-4 18 1 18 12 0 30-9 55-30 71z" fill="url(#bico-coat)"/>
+ <path d="M107 73c19 6 35 15 43 32l-20 15c-13-9-20-27-23-47zm242-4c-16 8-34 21-41 36l23 12c11-11 16-28 18-48z" fill="#d4a08b" stroke-width="2.5"/>
+ <path d="M128 104c20-18 46-28 74-28 12 0 20-4 27-11 2 5 0 9-4 15 8 0 17-3 23-7 1 6-3 11-7 14 40-2 77 14 91 43 8 17 8 40-2 59l9 7-16 1 9 8-19-1c-22 19-55 27-92 27-35 0-65-8-87-25l-19 1 8-10-16 2 11-12c-14-22-12-62 10-83z" fill="url(#bico-coat)"/>
+ <path d="M221 117c-13 2-22 14-27 27-10-12-26-19-40-14-17 6-23 23-20 44 4 25 33 45 65 48 44 4 91-5 111-34 14-22 8-47-12-54-15-5-32 2-42 14-5-17-18-33-35-31z" fill="url(#bico-face)" stroke="none"/>
+ <path d="M207 157c-12-17-36-35-61-23-13 6-19 21-13 31 7 12 29 12 43 2 11-8 21-11 31-10zm35 1c14-18 38-32 59-21 13 7 18 21 12 30-9 11-29 8-45 0-10-5-17-8-26-9z" fill="#515b54" stroke-width="2.5"/>
+ <path d="M166 155c4-6 11-7 16-4m94 2c5-3 11-2 16 1" fill="none" stroke="#f7e9d1" stroke-width="3"/>
+ <path d="M218 172c0-4 15-4 16 0 0 3-5 7-8 7-4 0-8-4-8-7z" fill="#3f4842" stroke="none"/>
+ <path d="M226 177c-1 8 10 15 19 11 4-2 6-5 7-9m-26-1c-2 7-10 13-18 9" fill="none" stroke-width="2.7"/>
+ <ellipse cx="160" cy="179" rx="11" ry="4" fill="#d4a08b" opacity=".84" stroke="none"/>
+ <ellipse cx="298" cy="180" rx="11" ry="4" fill="#d4a08b" opacity=".84" stroke="none"/>
+ <path d="M164 211c16 10 38 16 60 15 22 0 49-6 66-17 4 7 8 14 4 20-10 13-38 22-69 22-26 0-49-7-66-17-5-7-2-15 5-23z" fill="#aab394"/>
+ <path d="M246 245c15 6 29 6 50 2l4 18-14-4-3 17c-15-1-29-8-41-18z" fill="#aab394"/>
+ <path d="M177 224c13 8 29 11 45 13m35-1c9-2 17-4 24-8" fill="none" stroke="#77896d" stroke-width="2.1"/>
+ <g transform="rotate(-13 222 254)">
+  <rect x="187" y="215" width="72" height="87" rx="9" fill="#f9ead0" stroke="#724c41" stroke-width="3.1"/>
+  <rect x="193" y="221" width="60" height="75" rx="6" fill="none" stroke="#ce967f" stroke-width="1.2"/>
+  <path d="M223 274c-3-3-17-11-17-19 0-7 9-10 17-3 7-7 16-4 16 3 0 8-13 16-16 19z" fill="#bd6c5c" stroke="none"/>
+  <path d="M201 229v7m-3-3h6m41 49v7m-3-3h6" stroke="#9a7161" stroke-width="1.4"/>
+ </g>
+ <path d="M163 252c9-3 16 1 19 6 0-4 5-6 8-2 4 4 1 13-4 17-9 8-23 9-29 1-5-7-2-17 6-22zm103 11c11-2 21 4 20 12-1 10-7 16-20 13-8-2-15-8-13-13 1-2 4-3 7-2-3-2-2-8 6-10z" fill="#515b54"/>
+</g>
+<g fill="none" stroke="#ba7961" stroke-width="2.2" stroke-linecap="round"><path d="M58 146v17m-8-9h16M379 129v15m-7-7h14M59 220v10m-5-5h10"/><path d="M367 163v8m-4-4h8"/></g>
+</svg>

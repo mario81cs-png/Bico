@@ -1,0 +1,37 @@
+/* Bico 1.23.0: un único estilo para todo lo que se pliega (tarjeta, título serif y flecha «›»). */
+.journal-week,.trip-shell details.proposal,.vuelos details,#fly-old,details.fold{border:1px solid var(--line);border-radius:16px;background:var(--white);box-shadow:var(--shadow);padding:0 14px;margin:0 0 10px;overflow-wrap:anywhere}
+.journal-week>summary,.trip-shell details.proposal>summary,.vuelos details>summary,#fly-old>summary,details.fold>summary,#entry-coordinates>summary,.journal-week details>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px}
+.journal-week>summary,.trip-shell details.proposal>summary,.vuelos details>summary,#fly-old>summary,details.fold>summary{min-height:54px;padding:6px 2px;font:700 1.12rem/1.25 var(--serif);letter-spacing:-.01em;color:var(--ink)}
+.journal-week>summary::-webkit-details-marker,.trip-shell details.proposal>summary::-webkit-details-marker,.vuelos details>summary::-webkit-details-marker,#fly-old>summary::-webkit-details-marker,details.fold>summary::-webkit-details-marker,#entry-coordinates>summary::-webkit-details-marker,.journal-week details>summary::-webkit-details-marker{display:none}
+.journal-week>summary::marker,.journal-week details>summary::marker,#entry-coordinates>summary::marker{content:''}
+.journal-week>summary::after,.trip-shell details.proposal>summary::after,.vuelos details>summary::after,#fly-old>summary::after,details.fold>summary::after,#entry-coordinates>summary::after,.journal-week details>summary::after{content:'›';margin-left:auto;font:400 1.5rem/1 var(--sans);color:var(--wine);opacity:.7;transition:transform .15s}
+.journal-week[open]>summary::after,.trip-shell details.proposal[open]>summary::after,.vuelos details[open]>summary::after,#fly-old[open]>summary::after,details.fold[open]>summary::after,#entry-coordinates[open]>summary::after,.journal-week details[open]>summary::after{transform:rotate(90deg)}
+.journal-week[open]>summary,.trip-shell details.proposal[open]>summary,.vuelos details[open]>summary,#fly-old[open]>summary,details.fold[open]>summary{border-bottom:1px solid var(--line);margin-bottom:10px}
+.journal-week[open],.trip-shell details.proposal[open],.vuelos details[open],#fly-old[open],details.fold[open]{padding-bottom:12px}
+/* Pliegues dentro de una tarjeta: fila sencilla, sin caja. */
+.journal-week details,#entry-coordinates{border-top:1px solid var(--line);margin:6px 0}
+.journal-week details>summary,#entry-coordinates>summary{min-height:44px;font-weight:650;color:var(--leaf)}
+/* Subtarjetas de estadísticas con el mismo título serif que el resto. */
+.journal-item>h3{font:700 1.15rem/1.2 var(--serif);letter-spacing:-.01em;margin:0 0 6px}
+.journal-item>ul{margin:0;padding-left:1.1rem}
+/* Créditos del mapa más discretos. */
+.leaflet-control-attribution{font-size:.68rem!important;line-height:1.4}
+/* Los grupos de «Lo que hicimos» conservan su franja de color. */
+.journal-week.entry-group{border-left:5px solid var(--leaf)}.journal-week.entry-group.group-pending{border-left-color:var(--clay)}.journal-week.entry-group.group-dropped{border-left-color:var(--muted)}
+.journal-week.entry-group>summary{font-size:1.25rem}
+
+/* Findes dentro de «Los hicimos» / «Sin hacer»: una línea por finde, como los planes. */
+.week-line>.journal-item{margin:0 0 .6rem}
+.week-line details{border-top:1px solid var(--line);margin:6px 0}
+.week-outcome{font-size:.75rem;font-weight:700;color:var(--muted);background:#eee8dd;border-radius:999px;padding:3px 8px;white-space:nowrap}
+.week-line .entry-title{white-space:normal;overflow:visible;line-height:1.3}
+.week-line>summary{align-items:flex-start}.week-line>summary>*{padding-top:2px}
+
+/* «Ver todos»: enlace al final de una lista corta. */
+.see-all{display:inline-flex;align-items:center;margin:10px 2px 4px;font-weight:700;color:var(--wine);text-underline-offset:3px}
+.entry-group>.see-all{margin:12px 0 4px}
+/* Pantalla con todos los findes (diario.html?ver=findes). */
+.findes-back{display:none}
+body.only-findes .findes-back{display:inline-flex;margin:0 0 12px}
+body.only-findes main>*:not(#findes){display:none!important}
+body.only-findes #findes{display:block!important;margin-top:18px}

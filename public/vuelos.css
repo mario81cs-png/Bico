@@ -1,0 +1,20 @@
+.vuelos{padding-bottom:30px}
+.vuelo-hero{margin:18px 0 12px;background:linear-gradient(112deg,#f8eadc,#ecefdf);padding:22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.vuelo-hero img{width:clamp(60px,19vw,95px);height:auto}
+.vuelo-hero h1{font:700 clamp(2.1rem,7vw,4rem)/1 var(--serif);letter-spacing:-.05em;margin-bottom:8px}
+.vuelo-panel{padding:18px;margin:12px 0}
+.vuelo-panel h2,#fly-heading{font:700 clamp(1.35rem,5vw,2rem)/1.1 var(--serif);margin:0 0 9px}
+.flight-links{margin:7px 0 10px}.flight-links a{border:1px solid #d5dfcc;border-radius:20px;padding:7px 11px;background:var(--pale);font-size:.8rem;font-weight:750;color:var(--leaf);text-decoration:none}
+.vuelos summary{font-weight:750;cursor:pointer;margin:8px 0 4px;color:var(--leaf)}
+.vuelo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 10px}
+.filters{max-width:510px;margin-bottom:8px}
+.vuelo-grid label,#fly-form label{display:grid;gap:3px;min-width:0;font-size:.81rem;font-weight:700}
+.vuelos select,#fly-form select,#fly-form input:not([type=hidden],[type=checkbox]),#fly-form textarea{width:100%;min-width:0;background:#fffaf0;border:1px solid #d5c7b7;border-radius:8px;min-height:39px;padding:6px;color:var(--ink);font:inherit}
+.vuelo-card{border:1px solid var(--line);border-radius:13px;margin:8px 0;padding:12px;background:#fffcf5;overflow-wrap:anywhere}
+.vuelo-card h3{margin:0;font:700 1.28rem var(--serif);color:var(--leaf)}
+.vuelo-card .section-top{margin:0}.vuelo-card [class=price]{color:var(--wine);font-weight:800;white-space:nowrap}
+.vuelo-card .tag{white-space:normal}.vuelo-card .row{margin:6px 0}.vuelo-card a{font-size:.84rem;font-weight:750}
+#fly-dialog{width:min(525px,calc(100% - 24px));max-height:90dvh;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--white);color:var(--ink)}
+#fly-dialog::backdrop{background:#28241e80}
+#fly-form{display:grid;gap:8px}#fly-form .section-top{margin:0}#fly-form .inline{display:flex;align-items:flex-start;gap:7px}#fly-form .inline input{accent-color:var(--leaf);width:18px;height:18px;flex-shrink:0}#fly-form textarea{resize:vertical}
+@media(max-width:500px){.vuelo-hero,.vuelo-panel{padding:12px}.vuelo-card h3{font-size:1.12rem}.vuelo-grid label{font-size:.75rem}}

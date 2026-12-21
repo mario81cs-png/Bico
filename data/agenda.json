@@ -1,0 +1,159 @@
+{
+  "2026-12-03": [
+    {
+      "id": "carballo",
+      "title": "Feira de Artesanía de Nadal",
+      "place": "Carballo · 5 y 6 dic",
+      "source": "https://carballo.gal/evento/nadal-feira-de-artesania-obradoiros-infantis-con-pequenadal-legonadal-e-nadal-a-man/",
+      "lastDay": "2026-12-06"
+    },
+    {
+      "id": "santiago",
+      "title": "Mercado de Nadal",
+      "place": "Santiago · 5 y 6 dic",
+      "source": "https://www.santiagoturismo.com/axenda-cultural/mercado-de-nadal-2026",
+      "lastDay": "2026-12-06"
+    },
+    {
+      "id": "coruna",
+      "title": "Encendido en María Pita",
+      "place": "A Coruña · 4 dic",
+      "source": "https://www.coruna.gal/web/es/actualidad/navidad-2026?argIdioma=es",
+      "lastDay": "2026-12-04"
+    },
+    {
+      "id": "betanzos-pincho",
+      "title": "Semana do Pincho de Betanzos",
+      "place": "Betanzos · 4–6 dic",
+      "source": "https://sede.betanzos.gal/sxc/export/sites/betanzos/recursos/downloads/Varios/Bases-Semana-do-Pincho-2026.pdf#page=1",
+      "lastDay": "2026-12-06",
+      "category": "Gastronomía"
+    },
+    {
+      "id": "expoconvento",
+      "title": "ExpoConvento: dulces de convento",
+      "place": "A Coruña · 4–6 dic · Capuchinos",
+      "source": "https://www.elespanol.com/quincemil/vivir/20261203/expoconvento-llena-colas-iglesia-capuchinos-coruna-primer-dia-dulces-navidenos/1003744482073_0.amp.html",
+      "lastDay": "2026-12-06",
+      "category": "Gastronomía"
+    },
+    {
+      "id": "feira-nadal-coruna",
+      "title": "Feira Artesá do Nadal",
+      "place": "A Coruña · 5–6 dic · Méndez Núñez",
+      "source": "https://galegadeartesans.org/es/fan-ii-feira-artesa-do-nadal-26-27/",
+      "lastDay": "2026-12-06",
+      "category": "Mercado"
+    },
+    {
+      "id": "mercado-arteixo",
+      "title": "Mercado de Nadal de Arteixo",
+      "place": "Arteixo · Desde el 5 dic · Paseo fluvial da Igrexa",
+      "source": "https://acorunaxa.com/es/news/arteixo-encendera-la-navidad-el-4-de-diciembre-con-la-llegada-de-papa-noel-y-la-apertura-de-su-mercado/142161/",
+      "lastDay": "2026-12-06",
+      "category": "Mercado"
+    },
+    {
+      "id": "ferrol-armas",
+      "title": "Mercado de Nadal de Ferrol",
+      "place": "Ferrol · 4–6 dic · Praza de Armas",
+      "source": "https://www.lavozdegalicia.es/amp/noticia/ferrol/ferrol/2026/12/01/actriz-paula-gallego-encendera-alumbrado-navidad-ferrol-viernes/00031796138006915625972.htm",
+      "lastDay": "2026-12-06",
+      "category": "Mercado"
+    },
+    {
+      "id": "ferrol-regalarte",
+      "title": "Regalarte: mercado de artistas",
+      "place": "Ferrol · 5–6 dic · Praza da Constitución",
+      "source": "https://eldepartamental.es/cultura/regalarte-ferrol-2026-mercado-arte-navidad-artistas/",
+      "lastDay": "2026-12-06",
+      "category": "Mercado Nadal"
+    },
+    {
+      "id": "cedeira-murales",
+      "title": "Visita guiada: Murales Atlánticos",
+      "place": "Cedeira · 5 dic · 17:00 · Desde el museo",
+      "source": "https://www.cedeira.gal/o-museo-terras-de-cedeira-promove-visitas-guiadas-obradoiros-e-outras-actividades-para-nadal/?lang=es",
+      "lastDay": "2026-12-05",
+      "category": "Patrimonio"
+    },
+    {
+      "id": "cedeira-teixido",
+      "title": "Visita guiada: Santo André de Teixido",
+      "place": "Cedeira · 6 dic · 12:00",
+      "source": "https://www.cedeira.gal/o-museo-terras-de-cedeira-promove-visitas-guiadas-obradoiros-e-outras-actividades-para-nadal/?lang=es",
+      "lastDay": "2026-12-06",
+      "category": "Patrimonio"
+    },
+    {
+      "id": "barqueiro-marisco",
+      "title": "Festa do Marisco e Mercado Rural",
+      "place": "O Barqueiro · 5 dic · Puerto de O Barqueiro",
+      "source": "https://tastegalicia.com/evento/festa-marisco-o-barqueiro-2026/",
+      "lastDay": "2026-12-05",
+      "category": "Gastronomía"
+    },
+    {
+      "id": "valga-belen",
+      "title": "Belén artesanal en movimiento",
+      "place": "Valga · 4–6 dic · Campaña",
+      "source": "https://www.valga.gal/es/turismo-es/belen-artesanal-es",
+      "lastDay": "2026-12-06",
+      "category": "Nadal"
+    },
+    {
+      "id": "lugo-nadal",
+      "title": "Mercado de Nadal da Praza Maior",
+      "place": "Lugo · 4–6 dic · Praza Maior",
+      "source": "https://mapas.lugo.gal/gl/nadal-2026/resource/mercado-de-nadal-na-praza-maior",
+      "lastDay": "2026-12-06",
+      "category": "Mercado"
+    },
+    {
+      "id": "garufa-these-smiths",
+      "title": "These Smiths · tributo a The Smiths",
+      "place": "A Coruña · Garufa Club · 6 dic, 20:00",
+      "category": "Música · tributo rock",
+      "source": "https://www.coruna.gal/informacionjuvenil/es/convocatorias/actividades/actividades-simple?argIdioma=es",
+      "lastDay": "2026-12-06"
+    }
+  ],
+  "2026-12-10": [
+    {
+      "id": "carballo-feira-doce-2026",
+      "title": "Feira Doce de Carballo",
+      "place": "Carballo · Praza do Concello · 12 y 13 dic",
+      "source": "https://carballo.gal/evento/nadal-feira-doce-o-sabado-12-e-domingo-13-de-decembro/",
+      "day": "2026-12-12",
+      "lastDay": "2026-12-13",
+      "category": "Gastronomía de Nadal"
+    },
+    {
+      "id": "betanzos-mercado-social-2026",
+      "title": "Feira do Mercado Social de Betanzos",
+      "place": "Betanzos · Edificio Liceo · 11 dic",
+      "source": "https://espazo.coop/convocatorias-gl/convocatoria-de-postos-na-feira-do-mercado-social-betanzos-11-decembro/",
+      "day": "2026-12-11",
+      "lastDay": "2026-12-11",
+      "category": "Mercado de producto local"
+    },
+    {
+      "id": "betanzos-ferro-vello-2026",
+      "title": "Feira de antigüidades, coleccionismo e vintage",
+      "place": "Betanzos · Pistas do Carregal · 12 y 13 dic",
+      "source": "https://betanzoshoxe.es/es/agenda/antiguedades-vintage-carregal-feria-decima-edicion/",
+      "day": "2026-12-12",
+      "lastDay": "2026-12-13",
+      "category": "Mercado"
+    },
+    {
+      "id": "as-pontes-ruta-agua-2026",
+      "title": "Ruta del Agua: del embalse da Ribeira al lago de As Pontes",
+      "place": "As Pontes · 12 dic, 10:00 · Reserva obligatoria",
+      "source": "https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/diciembre/el-miteco-avanza-en-la-red-de-experiencias-turisticas-del-carbon.html",
+      "day": "2026-12-12",
+      "lastDay": "2026-12-12",
+      "category": "Visita guiada y patrimonio"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+Francia de bistrot|Croque monsieur;Quiche de puerro;Pollo a la mostaza;Sopa de cebolla
+Provenza en la cocina|Ratatouille;Tian de verduras;Pissaladière;Pollo con tomate y aceitunas
+Bretaña sin salir de casa|Galettes de trigo sarraceno;Crêpes de manzana;Far bretón;Sopa de pescado estilo bretón
+Italia de pasta corta|Penne all’arrabbiata;Pasta alla norma;Pasta con garbanzos;Orecchiette con brócoli
+Nápoles en la mesa|Pizza marinara;Pasta puttanesca;Berenjenas a la parmesana;Gnocchi alla sorrentina
+Sicilia entre limón y berenjena|Caponata;Arancini de ragú;Pasta con sardinas;Granita de limón
+Una trattoria romana|Carbonara;Amatriciana;Pollo a la romana;Saltimbocca
+Sabores de Portugal|Bacalhau à Brás;Bifanas;Caldo verde;Açorda de ajo y cilantro
+Una mesa del norte de Portugal|Francesinha;Tripas à moda do Porto;Rojões;Papas de sarrabulho
+Grecia para compartir|Tzatziki y pita;Spanakopita;Souvlaki;Fasolada
+Una fuente al estilo griego|Moussaka;Patatas al limón;Gemistá;Pollo al orégano
+Estambul en vuestro fogón|Menemen;Lahmacun;Sopa turca de lentejas;Köfte
+Un desayuno turco sin prisas|Çılbır;Simit y aceitunas;Börek de espinacas;Gözleme de patata
+Líbano de platos pequeños|Tabulé;Hummus sin tahini;Kafta;Ensalada fattoush
+Una mesa siria|Muhammara;Mujaddara;Kibbeh al horno;Fatté de garbanzos
+Marruecos con especias|Tajín de pollo y limón;Harira;Cuscús de verduras;Kefta con tomate
+Tostadas y sartenes del Magreb|Shakshuka;Msemen;Baghrir;Chakchouka de pimientos
+Túnez sin miedo a la harissa|Lablabi;Brik de patata;Ensalada méchouia;Ojja con huevo
+Senegal en una cazuela|Yassa de pollo;Mafé de verduras;Thieboudienne de pescado;Pastels senegaleses
+África occidental, entre arroz y especias|Arroz jollof;Akara;Kelewele;Estofado de cacahuete con batata
+Etiopía de legumbres|Misir wat;Shiro de garbanzo;Gomen;Atkilt wat
+Un asado inglés sin salir de casa|Pollo asado con verduras;Yorkshire pudding;Pastel de carne;Crumble de manzana
+Irlanda de olla lenta|Irish stew;Colcannon;Boxty;Pan de soda
+Un finde de cocina alemana|Frikadellen;Kartoffelsalat;Flammkuchen;Tarta de manzana alemana
+Un viaje a Suiza en la mesa|Rösti de cebolla;Älplermagronen;Sopa de cebada de los Grisones;Birchermüesli
+Polonia entre masa y patata|Pierogi de patata y cebolla;Bigos;Placki de patata;Barszcz con remolacha
+Hungría y su pimentón|Goulash;Paprikás de pollo;Lecsó;Lángos
+Croacia en la cazuela|Crni rižot;Pasticada;Soparnik;Brudet de pescado
+Escandinavia de plato sencillo|Albóndigas suecas;Sopa finlandesa de salmón;Tostadas danesas de pepino;Pytti panna
+Desayuno norteamericano en casa|Pancakes con fruta;French toast;Hash de patata y huevo;Muffins de arándanos
+Diner para dos|Hamburguesa smash;Sándwich de pastrami;Chili sin prisas;Aros de cebolla
+El sur de Estados Unidos|Gumbo;Jambalaya;Galletas saladas con salsa;Maíz a la mantequilla
+México de mercado|Tacos de tinga;Esquites;Tostadas de frijoles;Quesadillas de champiñones
+México con una buena salsa|Enchiladas verdes;Huevos rancheros;Chilaquiles rojos;Tacos de pescado
+Oaxaca para dos|Tlayuda de frijol;Mole negro con pollo;Memelas;Sopa de guías
+Cuba de sobremesa|Ropa vieja;Picadillo a la cubana;Moros y cristianos;Yuca con mojo
+Puerto Rico, entre arroz y plátano|Arroz con gandules;Tostones;Mofongo;Asopao de pollo
+República Dominicana sin prisa|Mangú de plátano;La bandera dominicana;Pollo guisado;Habichuelas con dulce
+Jamaica en vuestro horno|Pollo jerk;Rice and peas;Patties jamaicanas;Col jamaicana salteada
+Venezuela para rellenar|Arepa reina pepiada;Cachapa;Pabellón criollo;Tostones rellenos de pollo
+Colombia con cuchara y maíz|Ajiaco;Arepa de choclo;Arroz con pollo colombiano;Patacones con hogao
+Perú en un plato|Lomo saltado;Ají de gallina;Causa limeña;Arroz chaufa
+Perú para un aperitivo|Papa a la huancaína;Anticuchos de pollo;Tamal peruano;Cancha serrana
+Brasil de sábado|Feijoada;Moqueca;Pão de queijo;Farofa con plátano
+Argentina con las manos|Empanadas salteñas;Choripán con chimichurri;Milanesa;Alfajores de maicena
+Chile con cuchara y pan|Pastel de choclo;Cazuela chilena;Pan amasado;Porotos granados
+Ecuador para compartir|Llapingachos;Seco de pollo;Bolón de verde;Locro de papas
+Japón de diario|Katsu curry;Oyako don;Yaki onigiri;Sopa de miso con tofu
+Una mesa informal japonesa|Okonomiyaki;Yakisoba;Gyozas de verduras;Tamagoyaki
+Corea de arroz y salteados|Bibimbap;Bulgogi;Japchae;Pajeon
+Corea para picar|Tteokbokki;Pollo frito coreano;Mandú;Kimbap
+China de sartén rápida|Pollo gong bao;Berenjenas yuxiang;Fideos dan dan;Ternera con salsa de ostras
+China suave, sin picante obligatorio|Arroz con huevo al estilo chino;Tomate salteado con huevo;Rollitos de primavera;Pollo con jengibre y cebolleta
+Taiwán en una olla|San bei ji;Lu rou fan;Sopa taiwanesa de ternera;Pancake de cebolleta
+Vietnam de hierbas frescas|Bún chả;Phở de pollo;Gỏi cuốn;Bánh mì
+Tailandia entre lima y albahaca|Pad thai;Curry verde con verduras;Tom kha gai;Pad kra pao
+Indonesia, arroz y cacahuete|Nasi goreng;Gado-gado;Satay de pollo;Rendang
+Malasia de sabor intenso|Nasi lemak;Laksa;Roti canai;Char kway teow
+Filipinas dulce y salado|Adobo filipino de pollo;Pancit;Lumpia;Arroz con ajo filipino
+India del norte, olla y pan|Chana masala;Dal makhani;Aloo gobi;Pollo tikka masala
+Sur de la India vegetariano|Dosa;Sambar;Upma de verduras;Arroz al limón
+Sri Lanka y su coco|Pol sambol;Parippu de lentejas;Kottu roti;Curry de calabaza con coco
+Un menú de Georgia|Khachapuri;Lobio;Badrijani;Chakhokhbili de pollo
+Armenia con hierbas y pan|Lavash;Dolma armenia;Sopa spas;Lahmajoun armenio

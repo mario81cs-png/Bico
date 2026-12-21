@@ -1,0 +1,30 @@
+'use strict';
+const assert=require('node:assert/strict'),test=require('node:test');
+const {memory}=require('../lib/storage.cjs'),{slot,phrase,runThursday}=require('../lib/thursday.cjs');
+const phrases=require('../data/avisos-xoves.json');
+const a='https://fcm.googleapis.com/fcm/send/mobile-mario',b='https://fcm.googleapis.com/fcm/send/mobile-diana',c='https://fcm.googleapis.com/fcm/send/desktop';
+const mk=endpoint=>({endpoint,keys:{auth:Buffer.alloc(16,3).toString('base64url'),p256dh:Buffer.alloc(65,7).toString('base64url')}});
+test('30 non-repeating texts; Thursday window follows Galicia in both time changes',()=>{
+ assert.equal(phrases.length,30);assert.equal(new Set(phrases).size,30);assert(phrases.every(x=>x.length<=160));
+ assert.equal(slot(new Date('2026-12-10T08:00:00Z')),'2026-12-10');
+ assert.equal(slot(new Date('2027-07-08T07:00:00Z')),'2027-07-08');
+ assert.equal(slot(new Date('2026-12-10T07:00:00Z')),null);
+ assert.equal(slot(new Date('2026-12-11T08:00:00Z')),null);
+ assert.notEqual(phrase('2026-12-10'),phrase('2026-12-17'));
+});
+test('Thursday run refreshes the agenda, sends once per opted-in role, and ignores testing-only devices',async()=>{
+ const store=memory(),sent=[];let refreshed=0;
+ const webpush={sendNotification:async (...xs)=>{assert(refreshed);sent.push(xs);}};
+ const agenda={refresh:async()=>{refreshed++;}};
+ const contact='https://example.net',now=new Date('2026-12-10T08:00:00Z');
+ await store.modify(db=>db.pushTest={keys:{publicKey:'test-pub',privateKey:'test-secret'},subs:{mario:[mk(c),mk(a)],diana:[mk(b)]},weeklyPhones:{mario:a,diana:b}});
+ const input={store,now,contact,webpush,agenda};
+ await Promise.all([runThursday(input),runThursday(input),runThursday(input)]);
+ assert.deepEqual(sent.map(x=>x[0].endpoint).sort(),[a,b].sort());
+ assert(sent.every(x=>JSON.parse(x[1]).body===phrases[0]));
+ await runThursday({...input,now:new Date('2026-12-10T08:45:00Z')});
+ assert.equal(sent.length,2);
+ await store.modify(db=>{delete db.pushTest.weeklyPhones.diana;db.weeks['2026-12-17']={skipped:true};});
+ assert.deepEqual(await runThursday({...input,now:new Date('2026-12-17T08:00:00Z')}),{sent:0});
+ assert.equal(sent.length,2);
+});

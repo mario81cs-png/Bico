@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Chollos de vuelo · Bico</title>
+<link rel="icon" href="/bico-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/citas-171.css"><link rel="stylesheet" href="/vuelos.css"><script defer src="/vuelos.js"></script><link rel="stylesheet" href="/bico-ui-1.css"></head>
+<body>
+<header class="site-head"><div class="wrap top"><a class="brand" href="/"><span class="brand-icon" aria-hidden="true">♥</span><span>Citas sorpresa<small>CON BICO</small></span></a><a href="/" class="jump">← Volver a la baraja</a></div></header>
+<main class="wrap vuelos">
+ <section class="panel vuelo-hero">
+ <div><p class="eyebrow">UNHA ESCAPADA SEN PRÉSA</p><h1>Chollos de vuelo<span class="dot">.</span></h1><p>Desde A Coruña o Santiago. Ida y vuelta para dos, sin correos ni avisos.</p><p class="muted">Tablón manual: guardad solo lo que hayáis comprobado en la aerolínea. Bico no busca precios automáticamente ni reserva.</p></div>
+ <img src="/bico-icon-192.png" width="95" height="95" alt="Bico el mapache">
+ </section>
+ <section class="panel vuelo-panel" aria-labelledby="fly-sources"><h2 id="fly-sources">Dónde buscar</h2>
+  <div class="row flight-links"><a href="https://www.skyscanner.es/destinos/consejos/como-encontrar-vuelos-baratos-a-cualquier-lugar" rel="noopener noreferrer" target="_blank">Skyscanner</a><a href="https://www.google.com/travel/flights/index.es.html" rel="noopener noreferrer" target="_blank">Google Vuelos</a></div>
+  <details><summary>Ver ofertas en las aerolíneas</summary>
+   <div class="row flight-links"><a href="https://www.iberia.com/es/vuelos-baratos/desde-A-Coruna/" rel="noopener noreferrer" target="_blank">Iberia Coruña</a><a href="https://www.aireuropa.com/es-es/ofertas-de-vuelos-desde-la-coruna" rel="noopener noreferrer" target="_blank">Air Europa Coruña</a><a href="https://www.vueling.com/es/vuelos-baratos-desde-acoruna" rel="noopener noreferrer" target="_blank">Vueling Coruña</a><a href="https://www.vueling.com/es/vuelos-baratos-desde-santiagodecompostela" rel="noopener noreferrer" target="_blank">Vueling Santiago</a><a href="https://www.ryanair.com/es/es/flights" rel="noopener noreferrer" target="_blank">Ryanair</a></div>
+  </details>
+  <p class="muted">Buscad con fechas flexibles. Un precio «desde» o de un solo trayecto no cuenta: elegid dos adultos, ida y vuelta, y anotad lo que realmente incluye la tarifa.</p>
+ </section>
+ <section class="panel vuelo-panel">
+  <div class="section-top"><div><p class="eyebrow">AS VOSAS OFERTAS</p><h2>Tablón compartido</h2></div><button id="fly-new" type="button" class="btn">＋ Guardar oferta</button></div>
+  <div class="vuelo-grid filters"><label>Salida<select id="fly-origin"><option value="">Los dos aeropuertos</option><option value="LCG">A Coruña (LCG)</option><option value="SCQ">Santiago (SCQ)</option></select></label>
+  <label>Mostrar<select id="fly-filter"><option value="">Todas las recientes</option><option value="deals">Hasta 120 € para dos</option><option value="short">Escapadas de viernes a sábado o domingo</option></select></label></div>
+  <p id="fly-msg" role="status" class="hint">Cargando el tablón…</p><div id="fly-recent"></div>
+  <details id="fly-old" hidden><summary>Archivadas o pendientes de revisar</summary><div id="fly-old-items"></div></details>
+ </section>
+</main>
+<dialog id="fly-dialog" aria-labelledby="fly-heading"><form id="fly-form">
+ <div class="section-top"><h2 id="fly-heading">Guardar oferta</h2><button id="fly-close" type="button" class="ghost">Cerrar</button></div>
+ <input type="hidden" name="id">
+ <div class="vuelo-grid">
+  <label>Sale y vuelve a<select name="origin" required><option value="LCG">A Coruña (LCG)</option><option value="SCQ">Santiago (SCQ)</option></select></label>
+  <label>Destino<input name="destination" required maxlength="90" placeholder="Barcelona, por ejemplo"></label>
+  <label>Aeropuerto de destino (opcional)<input name="destinationIata" maxlength="3" placeholder="BCN"></label>
+  <label>Aerolínea<input name="airline" required maxlength="75"></label>
+  <label>Fecha de ida<input name="outDate" type="date" required></label>
+  <label>Fecha de vuelta<input name="backDate" type="date" required></label>
+  <label>Ida: salida (opcional)<input name="outHour" type="time"></label>
+  <label>Ida: llegada (opcional)<input name="outArrival" type="time"></label>
+  <label>Vuelta: salida (opcional)<input name="backHour" type="time"></label>
+  <label>Vuelta: llegada (opcional)<input name="backArrival" type="time"></label>
+ </div>
+ <label class="inline"><input name="overnight" type="checkbox"> La vuelta aterriza al día siguiente</label>
+ <p class="muted">Introduce las horas locales que indica la aerolínea.</p>
+ <div class="vuelo-grid">
+  <label>Precio total para dos (€)<input name="price" inputmode="decimal" maxlength="9" required placeholder="119,98"></label>
+  <label>Equipaje incluido (opcional)<input name="bag" maxlength="140" placeholder="Ej. bolso pequeño por persona"></label>
+ </div>
+ <label>Enlace a la aerolínea<input name="booking" type="url" required maxlength="2000" placeholder="https://…"></label>
+ <label>Plan en destino (opcional)<input name="event" maxlength="150" placeholder="Feria, mercado, visita…"></label>
+ <label>Enlace al plan (opcional)<input name="eventURL" type="url" maxlength="2000" placeholder="Programa u organizador"></label>
+ <label>Nota (opcional)<textarea name="note" rows="2" maxlength="270" placeholder="Traslado, condiciones o algo a recordar"></textarea></label>
+ <label class="inline"><input name="checked" type="checkbox" required> He comprobado ahora el precio de ida y vuelta para dos adultos.</label>
+ <p id="fly-error" class="err" role="alert"></p>
+ <button type="submit" class="btn" id="fly-submit">Guardar en el tablón</button>
+</form></dialog>
+</body></html>

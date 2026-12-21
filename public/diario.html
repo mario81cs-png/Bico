@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O diario de Bico</title>
+<link rel="icon" href="/bico-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/citas-171.css"><link rel="stylesheet" href="/leaflet-194.css"><link rel="stylesheet" href="/diario-121.css">
+<script defer src="/leaflet-194.js"></script><script defer src="/diario-121.js"></script>
+<link rel="stylesheet" href="/bico-ui-1.css"></head>
+<body>
+<header class="site-head"><div class="wrap top"><a class="brand" href="/"><span class="brand-icon" aria-hidden="true">♥</span><span>Citas sorpresa<small>CON BICO</small></span></a><a href="/" class="jump">← Volver a la baraja</a></div></header>
+<main class="wrap letter">
+<section class="panel journal-hero">
+<div><p class="eyebrow">O QUE IMOS FACENDO XUNTOS</p><h1>O diario de Bico<span class="dot">.</span></h1><p>Todo lo que hacéis juntos, en casa y fuera: lo que salió, lo que vivisteis y lo que aún os espera.</p></div>
+<img src="/bico-icon-192.png" width="100" height="100" alt="Bico, el mapache">
+</section>
+<nav class="journal-nav row" aria-label="Secciones del diario"><a href="#pormarcar" id="nav-mark" hidden>Por marcar</a><a href="#memorias">Lo que hicimos</a><a href="#mapa">Mapa</a><a href="#findes">Por findes</a><a href="#numeros">Estadísticas</a></nav>
+<p id="diario-msg" class="hint" role="status" aria-live="polite">Cargando el diario…</p>
+<section class="panel journal-panel" id="pormarcar" hidden>
+<div class="journal-head"><div><p class="eyebrow">PLANES ACORDADOS EN LA BARAJA</p><h2>Por marcar</h2></div></div>
+<p class="muted">¿Lo hicisteis? Al marcarlo pasa a vuestro diario y podéis añadir fotos.</p>
+<div id="to-mark"></div>
+</section>
+<section class="panel journal-panel" id="memorias">
+<div class="journal-head"><div><p class="eyebrow">PARA VOLVER A MIRAR</p><h2>Lo que hicimos</h2></div><div class="row"><button id="new" class="btn" type="button">＋ Añadir un plan</button><button type="button" id="export" class="btn secondary">Exportar CSV</button></div></div>
+<div class="where-filter" role="group" aria-label="Filtrar por dónde"><button type="button" data-where="" aria-pressed="true">Todo</button><button type="button" data-where="casa" aria-pressed="false">En casa</button><button type="button" data-where="fuera" aria-pressed="false">Fuera</button></div>
+<div id="entries"></div>
+<details class="journal-week" id="recollections-export">
+<summary>Exportar recuerdos a ZIP</summary>
+<form id="recollections-export-form">
+<div class="rec-fields">
+<label>Selección<select name="mode"><option value="plan">Un plan</option><option value="week">Una semana</option><option value="month">Un mes</option><option value="range">Entre dos fechas</option></select></label>
+<label id="rec-plan">Plan<select name="plan"></select></label>
+<label id="rec-week" hidden>Un día de esa semana<input type="date" name="week"></label>
+<label id="rec-month" hidden>Mes<input type="month" name="month"></label>
+<label id="rec-start" hidden>Desde<input type="date" name="start"></label>
+<label id="rec-end" hidden>Hasta<input type="date" name="end"></label>
+</div>
+<button type="submit" class="btn secondary">Descargar recuerdos</button>
+<p id="recollections-export-msg" role="status" class="muted"></p>
+</form>
+</details>
+</section>
+<section class="panel journal-panel" id="mapa">
+<div class="journal-head"><div><p class="eyebrow">PEGADAS DE BICO</p><h2>Vuestro mapa</h2></div></div>
+<div class="journal-filters">
+<label>Mostrar<select id="map-type"><option value="both">Hechos y pendientes</option><option value="done">Lo que hicimos</option><option value="pending">Nos quedó pendiente</option></select></label>
+<label>Año<select id="map-year"><option value="">Todos</option></select></label>
+<label>Tipo de plan<select id="map-category"><option value="">Todos</option></select></label>
+</div>
+<div class="map-frame"><div id="map-leaflet" role="region" aria-label="Mapa de vuestros planes"></div></div>
+<div class="row map-tools"><button type="button" class="ghost" id="map-fit">Ver todos</button><button type="button" class="ghost" id="map-kml">Llevar a Google Maps</button></div>
+<p class="muted map-foot">En casa (burdeos) y fuera · Sin GPS ni seguimiento · Mapa: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></p>
+<p class="muted" id="map-kml-help" hidden>Archivo descargado. En el ordenador, abre <a href="https://www.google.com/mymaps" target="_blank" rel="noopener noreferrer">Google My Maps</a> → Crear un mapa → Importar, y elige el archivo. Luego lo verás en la app de Google Maps, en Guardados → Mapas.</p>
+<div id="map-result" aria-live="polite"></div>
+</section>
+<section class="panel journal-panel" id="findes">
+<div class="journal-head"><div><p class="eyebrow">CADA SOBRE, A SÚA HISTORIA</p><h2>Diario por findes</h2></div></div><a class="jump findes-back" href="diario.html">← Volver al diario</a>
+<div id="weeks"></div>
+<div id="trips"></div>
+</section>
+<section class="panel journal-panel" id="numeros">
+<div class="journal-head"><div><p class="eyebrow">CURIOSIDADES, NON UNHA COMPETICIÓN</p><h2>Vuestros números</h2></div><label>Periodo<select id="period"><option value="30">Últimos 30 días</option><option value="90">Últimos 90 días</option><option value="0">Desde el principio</option></select></label></div>
+<p class="muted">Los votos individuales no se muestran. Las estadísticas de voto se actualizan cuando cierra el finde; los recuentos de orden y primeras coincidencias empiezan con esta versión.</p>
+<div id="stats"></div>
+</section>
+</main>
+<dialog id="entry-dialog" aria-labelledby="entry-heading">
+<form id="entry-form">
+<div class="journal-head"><h2 id="entry-heading">Añadir un plan</h2><button class="ghost" id="close-entry" type="button">Cerrar</button></div>
+<input type="hidden" name="id"><input type="hidden" name="ref"><input type="hidden" name="precision">
+<label>Plan<input name="title" maxlength="120" required></label>
+<div class="form-grid">
+<label>Estado<select name="status"><option value="done">Lo hicimos</option><option value="pending">Nos queda pendiente</option><option value="dropped">Lo dejamos pasar</option></select></label>
+<label>Fecha<input type="date" name="date" required></label>
+<label>Dónde<select name="where"><option value="fuera">Fuera</option><option value="casa">En casa</option></select></label>
+<label>Tipo de plan<input name="category" maxlength="65" placeholder="Visita, gastronomía, mercado…"></label>
+<label>Lugar (opcional)<input name="place" maxlength="150" placeholder="Por ejemplo, Betanzos"></label>
+</div>
+<div class="form-grid">
+<div class="home-row"><button type="button" id="use-home" class="ghost">📍 En casa</button><span id="home-note" class="muted"></span></div><label>Google Maps (opcional)<input name="maps" type="text" inputmode="url" autocomplete="off" maxlength="2048" placeholder="Enlace o coordenadas"></label>
+<label>Web (opcional)<input name="web" type="url" maxlength="2048" placeholder="Guía, carta o programa"></label>
+</div>
+<p id="entry-location" class="hint"></p>
+<details id="entry-coordinates"><summary>Ajustar el punto del mapa</summary><p class="muted">Pega las coordenadas tal cual las copia Google Maps (por ejemplo 43.3859, -8.4065) o déjalo vacío si prefieres que no aparezca.</p><label>Coordenadas<input name="coords" type="text" inputmode="decimal" autocomplete="off" maxlength="80" placeholder="43.3859, -8.4065"></label><input type="hidden" name="lat"><input type="hidden" name="lng"><button type="button" id="clear-pin" class="ghost">Quitar punto</button> <button type="button" id="save-home" class="ghost">Guardar este punto como casa</button></details>
+<label>¿Repetiríais?<select name="repeat"><option value="">Sin valoración</option><option value="yes">Repetiríamos</option><option value="once">Una vez estuvo bien</option><option value="no">No era para nosotros</option></select></label>
+<label>Si cambió el plan, ¿por qué?<select name="reason"><option value="">Sin motivo indicado</option><option value="rain">El tiempo</option><option value="soldout">No quedaban entradas</option><option value="distance">Distancia</option><option value="price">Precio</option><option value="mood">Nos apeteció otra cosa</option><option value="other">Otro motivo</option></select></label>
+<label>Recuerdo o nota (opcional)<textarea name="note" rows="3" maxlength="700" placeholder="¿Qué os gustaría recordar?"></textarea></label>
+<div class="journal-photo-input">
+<label>Añadir fotos (opcional)<input id="entry-photo" type="file" multiple accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"></label>
+<p class="muted" id="entry-photo-state">JPG, PNG o WebP. Bico reduce y guarda la foto sin los datos de ubicación.</p>
+<div id="entry-photo-gallery"></div>
+</div>
+<p id="entry-error" class="err" role="alert"></p>
+<div class="row"><button id="save-entry" type="submit" class="btn">Guardar en el diario</button><button class="ghost" id="remove-entry" type="button">Borrar plan</button></div>
+</form>
+</dialog>
+<dialog id="rec-dialog" aria-labelledby="rec-title">
+<div class="journal-head"><div><p class="eyebrow">AS VOSAS PALABRAS</p><h2 id="rec-title">Recuerdos</h2></div><button id="rec-close" type="button" class="ghost">Cerrar</button></div>
+<p id="rec-subtitle" class="muted"></p>
+<div id="rec-people"></div>
+<form id="rec-write">
+<h3 id="rec-write-label">Escribe tu recuerdo</h3>
+<label>Tu recuerdo (opcional si subes un documento)<textarea rows="5" name="text" maxlength="12000" placeholder="¿Qué te gustaría recordar?"></textarea></label>
+<label>Subir un PDF o Word .docx (hasta 5 MB)<input type="file" id="rec-document" accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"></label>
+<label id="rec-remove-file" hidden><span><input name="removeFile" type="checkbox"> Quitar el documento ya guardado</span></label>
+<div class="row"><button id="rec-save" type="submit" class="btn">Guardar mi recuerdo</button><button id="rec-remove" type="button" class="ghost">Borrar mi recuerdo</button><button id="rec-export-one" type="button" class="ghost">Descargar los recuerdos de este plan</button></div>
+<p id="rec-msg" role="status" class="muted"></p>
+</form>
+</dialog>
+</body></html>

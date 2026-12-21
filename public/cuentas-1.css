@@ -1,0 +1,24 @@
+/* Pantallas de cuenta y opciones */
+.account-wrap{max-width:760px}
+.account-wrap .panel{margin-top:14px}
+.account-links{font-size:.85rem;margin-top:14px}
+.account-links a{color:var(--wine);font-weight:700}
+.proposal input{font:inherit;font-weight:400;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--white)}
+.proposal .check,.check{display:block!important;font-weight:500;font-size:.85rem;margin:10px 0;line-height:1.45}
+.check input{margin:0 8px 0 0;vertical-align:-2px;width:auto}
+.account-wrap h2{font-family:var(--serif)}
+.proposal small{font-weight:500}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:750;font-size:.9rem;margin-bottom:4px}
+.ok{color:var(--leaf);font-size:.85rem;font-weight:700}
+.btn.danger{background:#912e2f}
+.invite-link{width:100%;max-width:420px;font:inherit;font-size:.8rem;padding:8px 10px;border:1px dashed var(--line);border-radius:10px;background:#f4eee2;margin:6px 0}
+.advanced-body{padding:4px 16px 16px}
+.advanced-body h3{font-family:var(--serif);margin:16px 0 4px}
+#advanced{margin-top:14px}
+.account-actions{display:flex;gap:16px;align-items:center}
+.btn-link{text-decoration:underline}
+.proposal select{display:block;width:100%;margin-top:4px;font:inherit;font-size:.95rem;border:1px solid #d4c4ae;border-radius:8px;background:#fffdf8;color:var(--ink);padding:9px 8px}
+.proposal select:focus-visible{outline:3px solid #90563a;outline-offset:3px}
+.cycle-mode{margin-top:10px}
+.cycle-mode .check input{accent-color:var(--leaf)}

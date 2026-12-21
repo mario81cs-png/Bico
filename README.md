@@ -1,2 +1,8 @@
 # Bico
-Bico: planes sorpresa para ti solo, en pareja o en familia con niños. Cada semana abres una carta con ideas nuevas y elegís cuál hacer. Si sois dos, votáis juntos.
+
+App privada de citas sorpresa para una persona o una pareja: una carta de planes cada semana, votos, diario, mapa, viajes y avisos.
+
+- Node.js 24 (CommonJS, sin framework), MySQL en producción.
+- Arranque: `npm install` y `node server.cjs`. Pruebas: `npm test`.
+- Despliegue en Hostinger: ver `LEEME.md` y los `ACTUALIZAR-*.md` de cada versión.
+- Las contraseñas y claves van solo en las variables de entorno del servidor, nunca en este repositorio.

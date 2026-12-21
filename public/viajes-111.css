@@ -1,0 +1,14 @@
+.trip-shell .hero p:not(.eyebrow){max-width:45ch}
+.trip-idea{border:1px solid var(--line);border-radius:13px;padding:10px 12px;margin:6px 0;background:#fffaf2;overflow-wrap:anywhere}
+.trip-idea:has(input:checked){background:#e8efdf;border-color:#a1b694}
+.trip-idea label{display:flex;align-items:flex-start;gap:8px;font-weight:780;cursor:pointer}
+.trip-idea label input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--leaf);flex:0 0 auto}
+.trip-idea p{margin:4px 0;font-size:.81rem}
+.trip-idea .links{justify-content:flex-start}
+.trip-survey-group{margin:12px 0}
+.trip-survey-group legend{font:700 1.21rem var(--serif);color:var(--leaf)}
+.trip-actions{display:flex;gap:8px 13px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.trip-shell .proposal input,.trip-shell .proposal textarea{max-width:100%}
+.trip-shell .archive:last-of-type{margin-bottom:13px}
+.trip-shell{padding-bottom:22px}
+.trip-shell .compact{margin:7px 0}

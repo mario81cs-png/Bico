@@ -1,0 +1,9 @@
+.auto-fares[hidden],#auto-fare-status[hidden]{display:none}
+.auto-fares{background:#edf1e8;border-color:#dce5d8;margin:0 0 14px;padding:13px 15px;color:var(--ink)}
+.auto-fares h2{margin:0 0 8px;font:700 1.17rem var(--serif)}
+.auto-fares small{color:#4d5c4d}
+.auto-fare{display:grid;gap:5px;font-size:.86rem;background:#fffaf0;border:1px solid #dfe5d6;border-radius:12px;padding:10px 12px;margin-bottom:6px;overflow-wrap:anywhere}
+.auto-fare-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px;color:var(--leaf)}
+.auto-fare-price{white-space:nowrap}
+.auto-fare button{justify-self:start;margin-top:3px;padding:7px 12px;border:1px solid #b5c3af;border-radius:20px;background:#dfead8;color:#284433;font:inherit;font-weight:700;cursor:pointer}
+.auto-fare button:disabled{opacity:.7;cursor:progress}

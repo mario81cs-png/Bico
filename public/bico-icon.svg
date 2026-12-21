@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+ <defs>
+ <linearGradient id="bico-coat" x2=".35" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#a9aba0"/><stop offset="1" stop-color="#818981"/></linearGradient>
+ <linearGradient id="bico-face" x2=".28" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff4df"/><stop offset="1" stop-color="#ebd9bf"/></linearGradient>
+ <clipPath id="bico-tail"><path d="M287 275c24-7 42-22 59-43 14-18 24-40 42-47 21-8 38 9 36 32-1 29-23 65-52 82-28 16-57 20-85 16z"/></clipPath>
+</defs>
+ <rect width="512" height="512" rx="106" fill="#e0e9d8"/>
+ <circle cx="256" cy="254" r="207" fill="#f3eadc"/>
+ <g stroke="#3f4842" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" transform="translate(256 257) scale(1.55) translate(-226 -150)"><path d="M128 137c-27-14-41-42-42-68-1-11 6-15 16-13 28 5 55 18 66 42zm160-37c11-22 34-38 60-49 10-4 18 1 18 12 0 30-9 55-30 71z" fill="url(#bico-coat)"/>
+ <path d="M107 73c19 6 35 15 43 32l-20 15c-13-9-20-27-23-47zm242-4c-16 8-34 21-41 36l23 12c11-11 16-28 18-48z" fill="#d4a08b" stroke-width="2.5"/>
+ <path d="M128 104c20-18 46-28 74-28 12 0 20-4 27-11 2 5 0 9-4 15 8 0 17-3 23-7 1 6-3 11-7 14 40-2 77 14 91 43 8 17 8 40-2 59l9 7-16 1 9 8-19-1c-22 19-55 27-92 27-35 0-65-8-87-25l-19 1 8-10-16 2 11-12c-14-22-12-62 10-83z" fill="url(#bico-coat)"/>
+ <path d="M221 117c-13 2-22 14-27 27-10-12-26-19-40-14-17 6-23 23-20 44 4 25 33 45 65 48 44 4 91-5 111-34 14-22 8-47-12-54-15-5-32 2-42 14-5-17-18-33-35-31z" fill="url(#bico-face)" stroke="none"/>
+ <path d="M207 157c-12-17-36-35-61-23-13 6-19 21-13 31 7 12 29 12 43 2 11-8 21-11 31-10zm35 1c14-18 38-32 59-21 13 7 18 21 12 30-9 11-29 8-45 0-10-5-17-8-26-9z" fill="#515b54" stroke-width="2.5"/>
+ <path d="M166 155c4-6 11-7 16-4m94 2c5-3 11-2 16 1" fill="none" stroke="#f7e9d1" stroke-width="3"/>
+ <path d="M218 172c0-4 15-4 16 0 0 3-5 7-8 7-4 0-8-4-8-7z" fill="#3f4842" stroke="none"/>
+ <path d="M226 177c-1 8 10 15 19 11 4-2 6-5 7-9m-26-1c-2 7-10 13-18 9" fill="none" stroke-width="2.7"/>
+ <ellipse cx="160" cy="179" rx="11" ry="4" fill="#d4a08b" opacity=".84" stroke="none"/>
+ <ellipse cx="298" cy="180" rx="11" ry="4" fill="#d4a08b" opacity=".84" stroke="none"/>
+ <path d="M164 211c16 10 38 16 60 15 22 0 49-6 66-17 4 7 8 14 4 20-10 13-38 22-69 22-26 0-49-7-66-17-5-7-2-15 5-23z" fill="#aab394"/>
+ </g>
+ </svg>

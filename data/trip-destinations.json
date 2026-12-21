@@ -1,0 +1,40 @@
+[
+  {
+    "id":"istanbul","name":"Estambul","country":"Turquía","countryCode":"TR","latitude":41.0128,"longitude":28.976,
+    "aliases":["estambul","istanbul","stambul","istanbul city","estambul turquia","istanbul turkey","istanbul turkiye"],
+    "suggestions":[
+      ["santa-sofia","Santa Sofía","Patrimonio","Una visita a Ayasofya en Sultanahmet, la gran referencia de la península histórica.","https://goturkiye.com/routes/2-day-itinerary-istanbul-historic-peninsula"],
+      ["gran-bazar","Gran Bazar (Kapalıçarşı)","Mercados","Perded un rato entre las galerías cubiertas de artesanía, textiles y antigüedades.","https://goturkiye.com/istanbul/historic-bazaars"],
+      ["kadikoy","Puestos de comida del mercado histórico de Kadıköy","Gastronomía local","Curiosead en el mercado de la orilla asiática: aceitunas, quesos, pescado y tiendas de barrio.","https://goturkiye.com/gastronomy/blog/istanbul-is-the-new-cool-shopping-at-its-best","Kadıköy Tarihi Çarşı"],
+      ["istanbul-modern","İstanbul Modern","Museos","Arte moderno y contemporáneo en Karaköy, junto al Bósforo.","https://www.istanbulmodern.org/en/visit"],
+      ["gulhane","Parque Gülhane","Paseos","Un paseo tranquilo entre los jardines de la antigua península, cerca de Topkapı.","https://goturkiye.com/istanbul/gulhane-park"],
+      ["cisterna","Cisterna Basílica","Patrimonio","Bajad al antiguo depósito subterráneo para ver su bosque de columnas.","https://goturkiye.com/routes/2-day-itinerary-istanbul-historic-peninsula"],
+      ["bazar-especias","Bazar de las Especias (Mısır Çarşısı)","Mercados","Explorad un mercado cubierto de especias, frutos secos y dulces en Eminönü.","https://istanbul.goturkiye.com/spice-bazaar","Mısır Çarşısı"],
+      ["palacio-topkapi","Palacio de Topkapı","Patrimonio","Patios, pabellones y colecciones del antiguo palacio otomano.","https://goturkiye.com/routes/2-day-itinerary-istanbul-historic-peninsula"],
+      ["calle-istiklal","Paseo por İstiklal","Paseos","Recorred la calle peatonal entre Taksim y el entorno de Gálata.","https://goturkiye.com/istanbul/istiklal-caddesi-grande-rue-de-pera","İstiklal Caddesi"],
+      ["bakikoy-food","Comida callejera en Taksim y Beyoğlu","Gastronomía local","Un paseo de picoteo por İstiklal y calles próximas: maíz asado y otras especialidades callejeras según lo que encontréis.","https://goturkiye.com/routes/3-day-route-istanbul-vegetarian-street-foods","Taksim Square"],
+      ["museo-arqueologico","Museos Arqueológicos de Estambul","Museos","Una pausa bajo techo para descubrir las colecciones arqueológicas próximas a Topkapı.","https://goturkiye.com/branding/press-releases/live-an-unforgettable-48-hours-in-istanbul","İstanbul Arkeoloji Müzeleri"],
+      ["mezquita-azul","Mezquita Azul (Sultanahmet)","Patrimonio","Visitad el exterior y, si el horario de culto lo permite, el interior. Consultad antes las normas de visita.","https://goturkiye.com/routes/2-day-itinerary-istanbul-historic-peninsula"],
+      ["torre-galata","Torre de Gálata","Patrimonio","Subid a esta torre del barrio de Gálata para ver el perfil de la ciudad.","https://goturkiye.com/branding/press-releases/live-an-unforgettable-48-hours-in-istanbul"],
+      ["moda","Paseo de Kadıköy a Moda","Paseos","Cruzad a la orilla asiática para pasear por Kadıköy y acercaros al entorno costero de Moda.","https://goturkiye.com/istanbul/the-24-hour-hustle-and-bustle","Moda Sahili"],
+      ["galataport","Paseo marítimo de Galataport","Paseos","Una vuelta junto al agua por Karaköy, fácil de combinar con el museo cercano.","https://goturkiye.com/istanbul/galataport"],
+      ["tunel","Tranvía subterráneo Tünel","Experiencias","Probad el breve tramo del funicular histórico entre Karaköy y Beyoğlu; consultad el servicio.","https://goturkiye.com/istanbul/tunel","Karaköy Tünel"]
+    ]
+  },
+  {
+    "id":"madrid","name":"Madrid","country":"España","countryCode":"ES","latitude":40.4168,"longitude":-3.7038,
+    "aliases":["madrid","madrid espana","madrid spain"],
+    "suggestions":[
+      ["retiro","Parque de El Retiro","Paseos","Pasead por el estanque y el Parterre; consultad si hay cierres por meteorología.","https://www.esmadrid.com/informacion-turistica/parque-del-retiro"],
+      ["prado","Museo del Prado","Museos","Elegid unas pocas salas o cuadros y haced una visita sin prisas.","https://entradas.museodelprado.es/"],
+      ["san-miguel","Mercado de San Miguel","Gastronomía local","Una opción para picar cerca de la Plaza Mayor; consultad los puestos y precios antes de ir.","https://www.esmadrid.com/en/madrid-designation-origin"],
+      ["madrid-rio","Madrid Río","Paseos","Paseo a orillas del Manzanares entre los puentes y las zonas verdes.","https://www.esmadrid.com/informacion-turistica/madrid-rio"],
+      ["thyssen","Museo Thyssen-Bornemisza","Museos","Viajad del arte antiguo al impresionismo o elegid una exposición temporal.","https://www.museothyssen.org/visita/horarios-tarifas"],
+      ["plaza-mayor","Plaza Mayor","Patrimonio","Recorred los soportales de la plaza y las calles del casco antiguo.","https://www.esmadrid.com/madrid-72-horas"],
+      ["paseo-prado","Paseo del Prado","Patrimonio","Una vuelta por el Paisaje de la Luz entre Cibeles y el entorno del Prado.","https://www.esmadrid.com/paseo-del-arte"],
+      ["san-anton","Mercado de San Antón","Gastronomía local","Curiosead los puestos de Chueca o haced una parada para comer algo.","https://www.esmadrid.com/en/madrid-designation-origin"],
+      ["cebada","Mercado de la Cebada","Mercados","Una parada de mercado en La Latina, fácil de combinar con el casco antiguo.","https://www.esmadrid.com/madrid-72-horas"],
+      ["san-isidro","Museo de San Isidro","Museos","Descubrid en La Latina cómo era Madrid desde sus orígenes.","https://www.esmadrid.com/informacion-turistica/museo-san-isidro-los-origenes-de-madrid"]
+    ]
+  }
+]
