@@ -1,6 +1,6 @@
 {
   "name": "citas-sorpresa-bico",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "private": true,
   "description": "Baraja de citas sorpresa para una persona o una pareja",
   "main": "server.cjs",
