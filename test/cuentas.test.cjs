@@ -119,7 +119,7 @@ test('Invitaciones: caducidad, enlace sin correo y páginas públicas',async t=>
  assert.equal((await x.get(null,'/api/invitacion?t='+token(inv.data.link))).data.from,'Dani');
  x.at('2026-12-11T12:30:00Z');
  assert.equal((await x.get(null,'/api/invitacion?t='+token(inv.data.link))).status,410);
- for(const p of ['/registro','/unirse','/privacidad','/olvide','/cuentas-1.js','/cuentas-3.js'])assert.equal((await x.send(p)).status,200,p);
+ for(const p of ['/registro','/unirse','/privacidad','/olvide','/cuentas-1.js','/cuentas-3.js','/recomendar-1.js'])assert.equal((await x.send(p)).status,200,p);
  assert.equal((await x.send('/cuenta',{redirect:'manual'})).status,303);
 });
 
